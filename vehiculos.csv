@@ -1,1 +1,4 @@
 Tipo,Modelo,Patente,Color,Titular,Kilometraje,Puertas,TipoAuto,Cilindrada,TipoMoto,Altura,CargaMaxima
+Auto,Focus Titanium,ABC123,ROJO,Tadeo,27000,4,SEDAN,,,,
+Camion,Volvo FH,GHI789,BLANCO,Carlos,351000,,,,,3.8,18000.0
+Moto,XR150,DEF456,NEGRO,Juan,13000,,,150,ENDURO,,

@@ -4,7 +4,7 @@
     "modelo": "Focus Titanium",
     "patente": "ABC123",
     "color": "ROJO",
-    "titular": "Tadeo Ibaceta",
+    "titular": "Tadeo",
     "kilometraje": 27000,
     "puertas": 4,
     "categoria": "SEDAN"
@@ -28,15 +28,5 @@
     "kilometraje": 13000,
     "cilindrada": 150,
     "categoria": "ENDURO"
-  },
-  {
-    "tipo": "Auto",
-    "modelo": "Clio",
-    "patente": "VVV567",
-    "color": "NEGRO",
-    "titular": "Juan",
-    "kilometraje": 80000,
-    "puertas": 3,
-    "categoria": "DEPORTIVO"
   }
 ]
