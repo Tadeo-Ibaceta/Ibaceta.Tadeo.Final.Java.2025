@@ -1,0 +1,35 @@
+<==============================================>
+          REPORTE DE VEHÍCULOS
+<==============================================>
+
+Cantidad de vehículos: 3
+
+<---------------------------------------------->
+Tipo: Auto
+Modelo: Focus Titanium
+Patente: ABC123
+Titular: Tadeo
+Color: ROJO
+Kilometraje: 27000
+Puertas: 4
+Categoría: SEDAN
+<---------------------------------------------->
+Tipo: Camion
+Modelo: Volvo FH
+Patente: GHI789
+Titular: Carlos
+Color: BLANCO
+Kilometraje: 351000
+Altura: 3.8 m
+Carga máxima: 18000.0 kg
+<---------------------------------------------->
+Tipo: Moto
+Modelo: XR150
+Patente: DEF456
+Titular: Juan
+Color: NEGRO
+Kilometraje: 13000
+Cilindrada: 150
+Categoría: ENDURO
+
+<==============================================>

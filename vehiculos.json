@@ -1,0 +1,42 @@
+[
+  {
+    "tipo": "Auto",
+    "modelo": "Focus Titanium",
+    "patente": "ABC123",
+    "color": "ROJO",
+    "titular": "Tadeo Ibaceta",
+    "kilometraje": 27000,
+    "puertas": 4,
+    "categoria": "SEDAN"
+  },
+  {
+    "tipo": "Camion",
+    "modelo": "Volvo FH",
+    "patente": "GHI789",
+    "color": "BLANCO",
+    "titular": "Carlos",
+    "kilometraje": 351000,
+    "altura": 3.8,
+    "cargaMaxima": 18000.0
+  },
+  {
+    "tipo": "Moto",
+    "modelo": "XR150",
+    "patente": "DEF456",
+    "color": "NEGRO",
+    "titular": "Juan",
+    "kilometraje": 13000,
+    "cilindrada": 150,
+    "categoria": "ENDURO"
+  },
+  {
+    "tipo": "Auto",
+    "modelo": "Clio",
+    "patente": "VVV567",
+    "color": "NEGRO",
+    "titular": "Juan",
+    "kilometraje": 80000,
+    "puertas": 3,
+    "categoria": "DEPORTIVO"
+  }
+]
